@@ -1,0 +1,332 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>𒉭 ryiirx developer</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#050816;
+    color:white;
+    overflow-x:hidden;
+}
+
+body::before{
+    content:'';
+    position:fixed;
+    width:100%;
+    height:100%;
+    background:radial-gradient(circle at top,#2563eb33,transparent 60%),
+               radial-gradient(circle at bottom,#ff3c0033,transparent 60%);
+    z-index:-1;
+}
+
+header{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:20px;
+}
+
+.hero{
+    animation:fade 2s ease;
+}
+
+.hero h1{
+    font-size:85px;
+    font-weight:700;
+    background:linear-gradient(90deg,#38bdf8,#60a5fa,#ff5e00);
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+    text-shadow:0 0 30px #38bdf8;
+    animation:glow 3s infinite alternate;
+}
+
+.hero h2{
+    margin-top:15px;
+    font-size:30px;
+    color:#cbd5e1;
+}
+
+.hero p{
+    margin-top:20px;
+    color:#94a3b8;
+    font-size:18px;
+    line-height:1.9;
+    max-width:850px;
+}
+
+.buttons{
+    margin-top:35px;
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+.btn{
+    padding:15px 35px;
+    border-radius:15px;
+    text-decoration:none;
+    font-weight:600;
+    transition:0.4s;
+    position:relative;
+    overflow:hidden;
+}
+
+.discord{
+    background:#5865F2;
+    color:white;
+    box-shadow:0 0 20px #5865F2;
+}
+
+.roblox{
+    background:#ff5e00;
+    color:white;
+    box-shadow:0 0 20px #ff5e00;
+}
+
+.btn:hover{
+    transform:translateY(-8px) scale(1.05);
+}
+
+section{
+    padding:90px 10%;
+}
+
+.title{
+    text-align:center;
+    font-size:45px;
+    margin-bottom:50px;
+    color:#60a5fa;
+    text-shadow:0 0 20px #60a5fa;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:rgba(255,255,255,0.05);
+    border:1px solid rgba(255,255,255,0.1);
+    padding:35px;
+    border-radius:25px;
+    transition:0.4s;
+    backdrop-filter:blur(10px);
+    position:relative;
+}
+
+.card::before{
+    content:'';
+    position:absolute;
+    inset:0;
+    border-radius:25px;
+    padding:1px;
+    background:linear-gradient(135deg,#38bdf8,#ff5e00);
+    -webkit-mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);
+    -webkit-mask-composite:xor;
+    mask-composite:exclude;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 0 30px rgba(56,189,248,0.4);
+}
+
+.card h3{
+    color:#93c5fd;
+    margin-bottom:15px;
+    font-size:26px;
+}
+
+.card p{
+    color:#cbd5e1;
+    line-height:1.8;
+}
+
+.about{
+    max-width:1000px;
+    margin:auto;
+    text-align:center;
+    font-size:18px;
+    line-height:2;
+    color:#dbeafe;
+}
+
+.profile-box{
+    margin-top:40px;
+    background:rgba(255,255,255,0.05);
+    border-radius:25px;
+    padding:40px;
+    border:1px solid rgba(255,255,255,0.1);
+    box-shadow:0 0 30px rgba(96,165,250,0.2);
+}
+
+.profile-box h3{
+    margin-top:15px;
+    color:#60a5fa;
+}
+
+.profile-box p{
+    color:#e2e8f0;
+}
+
+footer{
+    text-align:center;
+    padding:35px;
+    border-top:1px solid rgba(255,255,255,0.1);
+    color:#94a3b8;
+}
+
+.fire{
+    position:fixed;
+    bottom:0;
+    width:100%;
+    height:120px;
+    background:linear-gradient(to top,rgba(255,94,0,0.8),transparent);
+    filter:blur(30px);
+    z-index:-1;
+    animation:fire 4s infinite alternate;
+}
+
+@keyframes glow{
+    from{
+        text-shadow:0 0 20px #38bdf8;
+    }
+    to{
+        text-shadow:0 0 45px #ff5e00;
+    }
+}
+
+@keyframes fade{
+    from{
+        opacity:0;
+        transform:translateY(40px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+@keyframes fire{
+    from{
+        opacity:0.5;
+    }
+    to{
+        opacity:1;
+    }
+}
+
+@media(max-width:768px){
+    .hero h1{
+        font-size:50px;
+    }
+
+    .hero h2{
+        font-size:22px;
+    }
+}
+</style>
+</head>
+<body>
+
+<div class="fire"></div>
+
+<header>
+    <div class="hero">
+        <h1>𒉭 ryiirx developer</h1>
+        <h2>Professional Developer • Builder • Mersin Roleplay Builder • Anadolu Roleplay Builder</h2>
+
+        <p>
+            Profesyonel askeri roleplay kampları, eski çağ buildleri, detaylı üsler ve özel roleplay haritaları geliştiriyorum. Usta derecede kamp sistemleriyle uğraşıyorum ve uzun süredir TAK, TMK, TKO, TMT, TPS, TPA, TPK, TSF, ATAF, TAF, THO, TCO ve TCA gibi kamplarda görev aldım. Mersin Roleplay Builder ve Anadolu Roleplay Builder projelerinde aktif olarak çalıştım.
+        </p>
+
+        <div class="buttons">
+            <a href="https://discord.gg/CdYzVJJy" target="_blank" class="btn discord">Discord Sunucum</a>
+
+            <a href="https://www.roblox.com/share?code=b057008c97df2e4aaa4704546d3d968d&type=Profile&source=ProfileShare&stamp=1779654964475" target="_blank" class="btn roblox">Roblox Profilim</a>
+        </div>
+    </div>
+</header>
+
+<section>
+    <h2 class="title">Uzmanlıklarım</h2>
+
+    <div class="cards">
+        <div class="card">
+            <h3>Askeri Kamplar</h3>
+            <p>
+                Gerçekçi askeri üsler, eğitim bölgeleri,
+                operasyon alanları ve profesyonel roleplay kampları tasarlıyorum.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Eski Çağ Buildleri</h3>
+            <p>
+                Tarihi şehirler, eski çağ yapıları,
+                özel atmosferik haritalar ve detaylı roleplay bölgeleri hazırlıyorum.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Roleplay Sistemleri</h3>
+            <p>
+                Roleplay sunucuları için profesyonel sistemler,
+                kamp alanları ve kaliteli builder projeleri geliştiriyorum.
+            </p>
+        </div>
+    </div>
+</section>
+
+<section>
+    <h2 class="title">Profil Bilgilerim</h2>
+
+    <div class="about">
+        <div class="profile-box">
+            <h3>Discord Nick</h3>
+            <p>.exqr._06</p>
+
+            <h3>İsim</h3>
+            <p>𒉭 ryiirx</p>
+
+            <h3>Roleplay Builder Ünvanları</h3>
+            <p>
+                Mersin Roleplay Builder • Anadolu Roleplay Builder • Professional Developer
+            </p>
+
+            <h3>Builder Alanları</h3>
+            <p>
+                Askeri kamplar • Eski çağ buildleri • Roleplay haritaları • Profesyonel üs tasarımları
+            </p>
+
+            <h3>Bulunduğum Kamplar</h3>
+            <p>
+                TAK • TMK • TKO • TMT • TPS • TPA • TPK • TSF • ATAF • TAF • THO • TCO • TCA
+            </p>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 𒉭 ryiirx • Neon Professional Portfolio</p>
+</footer>
+
+</body>
+</html>
+```
